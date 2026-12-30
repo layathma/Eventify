@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Eventify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">E</span>
+                Eventify
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="clubs.html">Clubs</a></li>
+                    <li><a href="details.html">Details</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-intro">
+            <h1>Upcoming Campus Events</h1>
+            <p>Search events by title and save your favourites with the heart button.</p>
+        </section>
+
+        <!-- Search Box -->
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search events by title...">
+        </div>
+
+        <!-- Event Cards Grid -->
+        <section class="card-grid">
+            <article class="card event-card">
+                <img src="images/design-day.jpg" alt="Students working on sketches and designs" class="card-img">
+                <div class="card-body">
+                    <span class="badge">Workshop</span>
+                    <h2 class="card-title">Creative Design Day</h2>
+                    <p class="card-text">
+                        A fun workshop where students practice sketching, layout design, and creative teamwork.
+                    </p>
+                    <p class="card-meta">Date: 15 January 2027</p>
+                    <div class="card-actions">
+                        <a href="details.html" class="btn">View Details</a>
+                        <button type="button" class="fav-btn">&#9825; Favourite</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card event-card">
+                <img src="images/music-night.jpg" alt="Student band performing at Campus Music Night" class="card-img">
+                <div class="card-body">
+                    <span class="badge">Music</span>
+                    <h2 class="card-title">Campus Music Night</h2>
+                    <p class="card-text">
+                        Relax outdoors with friends and enjoy live acoustic music by student performers.
+                    </p>
+                    <p class="card-meta">Date: 22 March 2027</p>
+                    <div class="card-actions">
+                        <a href="register.html" class="btn">Register</a>
+                        <button type="button" class="fav-btn">&#9825; Favourite</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card event-card">
+                <img src="images/tech-meetup.jpg" alt="Students attending a campus Tech Meetup seminar" class="card-img">
+                <div class="card-body">
+                    <span class="badge">Technology</span>
+                    <h2 class="card-title">Tech Meetup</h2>
+                    <p class="card-text">
+                        Listen to student talks, share coding tips, and connect with campus tech enthusiasts.
+                    </p>
+                    <p class="card-meta">Date: 29 April 2027</p>
+                    <div class="card-actions">
+                        <a href="register.html" class="btn">Register</a>
+                        <button type="button" class="fav-btn">&#9825; Favourite</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card event-card">
+                <img src="images/badminton.jpg" alt="Students playing a friendly badminton match indoors" class="card-img">
+                <div class="card-body">
+                    <span class="badge">Sports</span>
+                    <h2 class="card-title">Friendly Badminton</h2>
+                    <p class="card-text">
+                        Join casual doubles matches in the sports hall. All skill levels are welcome.
+                    </p>
+                    <p class="card-meta">Date: 5 May 2027</p>
+                    <div class="card-actions">
+                        <a href="register.html" class="btn">Register</a>
+                        <button type="button" class="fav-btn">&#9825; Favourite</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <p id="noResults" class="no-results">No events found. Try a different title.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy;  Eventify.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
